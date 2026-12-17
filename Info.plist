@@ -1,0 +1,7 @@
+<plist version="1.0"><dict>
+<key>CFBundleExecutable</key><string>Needle</string>
+<key>CFBundleIdentifier</key><string>local.needle.audio</string>
+<key>CFBundleName</key><string>Needle</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>NSHighResolutionCapable</key><true/>
+</dict></plist>

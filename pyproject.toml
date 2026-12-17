@@ -1,0 +1,18 @@
+[project]
+name = "needle-audio"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = ["yt-dlp[default]==2026.12.12", "imageio-ffmpeg==0.8.2"]
+
+[dependency-groups]
+dev = ["pytest", "ruff"]
+
+[tool.ruff.lint]
+extend-select = ["I", "UP", "B"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+extend-exclude = [".build"]

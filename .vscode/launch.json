@@ -1,0 +1,17 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Needle · Save a track",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/save.py",
+            "console": "integratedTerminal",
+            "args": ["${input:link}", "${input:format}", "${userHome}/Music/Needle"]
+        }
+    ],
+    "inputs": [
+        {"id": "link", "type": "promptString", "description": "YouTube track URL"},
+        {"id": "format", "type": "pickString", "description": "Audio format", "options": ["mp3", "m4a"]}
+    ]
+}
